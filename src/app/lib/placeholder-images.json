@@ -1,0 +1,41 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "clothing-1",
+      "description": "A classic navy blue linen shirt",
+      "imageUrl": "https://picsum.photos/seed/clothing1/400/600",
+      "imageHint": "navy blue linen shirt"
+    },
+    {
+      "id": "clothing-2",
+      "description": "A vibrant red summer floral dress",
+      "imageUrl": "https://picsum.photos/seed/clothing2/400/600",
+      "imageHint": "red floral dress"
+    },
+    {
+      "id": "clothing-3",
+      "description": "A modern black leather biker jacket",
+      "imageUrl": "https://picsum.photos/seed/clothing3/400/600",
+      "imageHint": "black leather jacket"
+    },
+    {
+      "id": "clothing-4",
+      "description": "A crisp white cotton t-shirt",
+      "imageUrl": "https://picsum.photos/seed/clothing4/400/600",
+      "imageHint": "white cotton t-shirt"
+    },
+    {
+      "id": "clothing-5",
+      "description": "An olive green minimalist hoodie",
+      "imageUrl": "https://picsum.photos/seed/clothing5/400/600",
+      "imageHint": "olive green hoodie"
+    },
+    {
+      "id": "clothing-6",
+      "description": "A sophisticated charcoal grey blazer",
+      "imageUrl": "https://picsum.photos/seed/clothing6/400/600",
+      "imageHint": "charcoal grey blazer"
+    }
+  ]
+}
